@@ -1,0 +1,7 @@
+runtime: python39
+
+env_variables:
+  PUBSUB_PROJECT_ID: "cto-tinaa-pltf-svc-lab-159cfb"
+  GOOGLE_APPLICATION_CREDENTIALS: "service-account-key.json"
+
+entrypoint: gunicorn -b :$PORT 'app:create_app()'
